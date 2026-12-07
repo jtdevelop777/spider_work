@@ -1,0 +1,27 @@
+# Zig build cache & output
+.zig-cache/
+zig-out/
+zig-cache/
+
+# Compiled binaries & object files
+*.exe
+*.o
+*.a
+spider_json
+spider_node
+sqlite3
+sqlite3_arm
+
+# SQLite runtime database files
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Logs & OS temp files
+*.log
+Thumbs.db
+.DS_Store
+
+sqlite3.c
+sqlite3.h
